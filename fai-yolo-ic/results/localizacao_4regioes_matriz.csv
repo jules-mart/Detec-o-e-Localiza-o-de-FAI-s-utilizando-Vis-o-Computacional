@@ -1,0 +1,13 @@
+treino,sinal,teste_P3-C2,teste_P3-C1,teste_P2-C2,teste_P2-C1,teste_P1-C2,teste_P1-C1
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,99.34,93.43,91.61,88.81,95.1,87.41
+P3-C1,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,77.48,97.08,83.92,75.52,76.22,68.53
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,88.74,88.32,93.71,81.12,88.11,76.22
+P2-C1,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,89.4,97.08,86.01,88.81,86.71,85.31
+P1-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,94.7,87.59,95.8,90.21,97.2,89.51
+P1-C1,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,92.05,97.81,92.31,93.71,93.71,92.31
+P3-C2,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,96.05,84.87,95.09,84.21,94.74,83.16
+P3-C1,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,89.47,96.05,85.61,88.82,85.61,87.02
+P2-C2,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,98.03,86.84,95.09,90.79,97.54,89.12
+P2-C1,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,92.76,96.05,91.93,98.03,95.79,95.79
+P1-C2,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,98.03,94.74,94.74,97.37,97.19,94.04
+P1-C1,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,98.03,95.39,94.04,98.03,96.49,97.19

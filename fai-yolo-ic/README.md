@@ -1,0 +1,72 @@
+# Generalização de métodos de visão computacional para detecção de FAIs sob variação da GD
+
+Iniciação científica: **Avaliação da Generalização de Métodos Baseados em Visão Computacional
+para Detecção de Faltas de Alta Impedância sob Variação da Geração Distribuída**.
+
+Os dados vêm de simulações de uma rede elétrica. Aplica-se a transformada de Fourier, geram-se
+matrizes e, a partir delas, heatmaps usados para treinar YOLO (e uma CNN ResNet18 em alguns testes)
+em duas tarefas: **detecção** da FAI e **localização** (classificação por região da rede).
+
+## Pipeline
+
+```
+simulação (.mat) -> Fourier -> matrizes -> heatmaps -> YOLO / CNN -> acurácia, AIC/BIC
+```
+
+Variações de entrada testadas:
+
+- **Sinal**: tensão (fases A, B, C) e corrente (fases A, B, C e neutro)
+- **Tipo**: amplitude ou ângulo
+- **Harmônicos**: 7 ou 100 (na localização também faixas como 12 a 16 e 12 a 49)
+- **Modo da imagem**: Log, Normalizada, Sem Fundamental
+
+## Estrutura
+
+```
+src/        scripts (00_planilha_para_csv.py, train_yolo_cls.py)
+notebooks/  notebooks do Colab
+data/       dados (não versionados) e data/regioes_4.csv (barra -> região)
+results/    CSVs limpos gerados a partir da planilha; raw/ guarda a planilha original
+```
+
+## Resultados (`results/`)
+
+Gerados por `python src/00_planilha_para_csv.py`. Acurácias estão em % nos CSVs de localização e
+ruído; em `deteccao_6x6.csv` estão como fração (0 a 1), como na planilha.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `deteccao_6x6.csv` | 504 configurações (sinal, tipo, harmônicos, modo) x 6 conjuntos de treino x 6 de teste, com média e status (`Valido`/`K`) |
+| `ruido.csv` | P3-C2, corrente fase B, 7 harmônicos, normalizada: conjunto de teste e SNR do teste x SNR do treino (sem ruído, 30, 45, 60 dB) |
+| `localizacao_n_regioes.csv` | acurácia por número de regiões (3, 4, 5, 6, 33) e conjunto de teste |
+| `localizacao_yolo_por_barra.csv` | YOLO 4 regiões por barra de medição (Normalizada/Log, AIC, BIC) |
+| `localizacao_harmonicas_mult3.csv` | mesmo teste com harmônicas 3, 6, 9, 12, 15 |
+| `localizacao_cnn_vs_yolo.csv` | CNN vs YOLO por sinal (treino P3-C2) |
+| `localizacao_4regioes_matriz.csv` | matriz treino x teste, corrente fases C e A, 100 harmônicos, normalizada |
+| `modos_imagem_aic_bic.csv` | modos de imagem x escala, ordenados por AIC |
+
+## Resultados preliminares (detecção)
+
+- Na diagonal (treino e teste no mesmo conjunto) a acurácia fica em ~0,997; fora dela cai.
+- Treinar em **P1-C2** generaliza mal (média 0,795, contra 0,90 a 0,93 nos outros) e testar em P1-C2
+  derruba todos os modelos. Muitos valores ficam em ~0,665.
+- 100 harmônicos (média 0,913) superam 7 (0,878); tensão (0,913) supera corrente (0,882); os modos de
+  imagem diferem pouco (Log 0,906, Sem Fundamental 0,892, Normalizada 0,888).
+- 107 das 504 configurações têm status `Valido`, 75 delas com 100 harmônicos.
+
+## Pendências
+
+- [ ] Definir o que são P1 a P3 e C1 e C2 (níveis de GD? cenários?)
+- [ ] Confirmar a orientação das matrizes (linha = treino, coluna = teste) em `ruido.csv` e `localizacao_4regioes_matriz.csv`
+- [ ] Documentar o critério de `Valido` vs `K` e da coluna `conjuntos_que_derrubam`
+- [ ] Confirmar que a linha "P3 - C3 / 33 regiões" da planilha é na verdade P3-C2
+- [ ] Em `ruido.csv`, os valores sem ruído estavam como fração e foram convertidos para %
+- [ ] Portar os notebooks (pipeline, treino, AIC/BIC) para `src/`
+- [ ] Escolher a licença
+
+## Como reproduzir as tabelas
+
+```bash
+pip install -r requirements.txt
+python src/00_planilha_para_csv.py
+```

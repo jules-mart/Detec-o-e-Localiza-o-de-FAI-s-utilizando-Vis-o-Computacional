@@ -1,0 +1,14 @@
+# dados pesados: ficam no Drive, não no Git
+data/*.mat
+data/matrizes/
+data/imagens/
+*.npy
+*.png
+*.jpg
+# treinos
+runs/
+*.pt
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

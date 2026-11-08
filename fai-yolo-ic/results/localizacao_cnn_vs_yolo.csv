@@ -1,0 +1,11 @@
+treino,sinal,cnn_normalizada,cnn_log,yolo_4regioes,yolo_aic,yolo_bic,yolo_5regioes,yolo_6regioes
+P3-C2,Corrente/FaseA/Amplitude/7_harmonicos/Normalizada,71.79,,,,,,
+P3-C2,Corrente/FaseB/Amplitude/7_harmonicos/Normalizada,86.54,,,,,,
+P3-C2,Corrente/FaseC/Amplitude/7_harmonicos/Normalizada,63.01,,,,,,
+P3-C2,Corrente/Neutro/Amplitude/7_harmonicos/Normalizada,60.69,,,,,,
+P3-C2,Tensao/FaseA/Amplitude/7_harmonicos/Normalizada,79.14,,,,,,
+P3-C2,Tensao/FaseB/Amplitude/7_harmonicos/Normalizada,82.5,,,,,,
+P3-C2,Tensao/FaseC/Amplitude/7_harmonicos/Normalizada,82.99,,,,,,
+P3-C2,Corrente/FaseA/Amplitude/100_harmonicos/Normalizada,98.62,,98.62,,,98.7,
+P3-C2,Corrente/FaseB/Amplitude/100_harmonicos/Normalizada,95.87,,,,,,
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,100.0,,99.34,210.64,512.36,100.0,73.61
