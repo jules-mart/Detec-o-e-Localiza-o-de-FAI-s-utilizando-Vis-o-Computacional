@@ -26,7 +26,10 @@ Variações de entrada testadas:
 src/        scripts (00_planilha_para_csv.py, train_yolo_cls.py)
 notebooks/  notebooks do Colab
 data/       dados (não versionados) e data/regioes_4.csv (barra -> região)
-results/    CSVs limpos gerados a partir da planilha; raw/ guarda a planilha original
+results/
+  deteccao/     CSVs dos experimentos de detecção
+  localizacao/  CSVs dos experimentos de localização
+  raw/          planilha de referência com os dados das duas tarefas
 ```
 
 ## Resultados (`results/`)
@@ -36,16 +39,16 @@ ruído; em `deteccao_6x6.csv` estão como fração (0 a 1), como na planilha.
 
 | Arquivo | Conteúdo |
 |---|---|
-| `deteccao_6x6.csv` | 504 configurações (sinal, tipo, harmônicos, modo) x 6 conjuntos de treino x 6 de teste, com média e status (`Valido`/`K`) |
-| `ruido.csv` | P3-C2, corrente fase B, 7 harmônicos, normalizada: conjunto de teste e SNR do teste x SNR do treino (sem ruído, 30, 45, 60 dB) |
-| `localizacao_n_regioes.csv` | acurácia por número de regiões (3, 4, 5, 6, 33) e conjunto de teste |
-| `localizacao_yolo_por_barra.csv` | YOLO 4 regiões por barra de medição (Normalizada/Log, AIC, BIC) |
-| `localizacao_harmonicas_mult3.csv` | mesmo teste com harmônicas 3, 6, 9, 12, 15 |
-| `localizacao_cnn_vs_yolo.csv` | CNN vs YOLO por sinal (treino P3-C2) |
-| `localizacao_4regioes_matriz.csv` | matriz treino x teste, corrente fases C e A, 100 harmônicos, normalizada |
-| `localizacao_ruido_matrizes.csv` | 3 matrizes de localização (30, 45 e 60 dB), com 6 conjuntos por eixo |
-| `localizacao_ruido_por_cenario.csv` | localização com corrente da fase C, 100 harmônicos, normalizada, nos blocos P3-C2 e P2-C2, com condições sem ruído e a 30, 45 e 60 dB |
-| `modos_imagem_aic_bic.csv` | modos de imagem x escala, ordenados por AIC |
+| [`deteccao_6x6.csv`](results/deteccao/deteccao_6x6.csv) | 504 configurações (sinal, tipo, harmônicos, modo) x 6 conjuntos de treino x 6 de teste, com média e status (`Valido`/`K`) |
+| [`ruido.csv`](results/deteccao/ruido.csv) | P3-C2, corrente fase B, 7 harmônicos, normalizada: conjunto de teste e SNR do teste x SNR do treino (sem ruído, 30, 45, 60 dB) |
+| [`localizacao_n_regioes.csv`](results/localizacao/localizacao_n_regioes.csv) | acurácia por número de regiões (3, 4, 5, 6, 33) e conjunto de teste |
+| [`localizacao_yolo_por_barra.csv`](results/localizacao/localizacao_yolo_por_barra.csv) | YOLO 4 regiões por barra de medição (Normalizada/Log, AIC, BIC) |
+| [`localizacao_harmonicas_mult3.csv`](results/localizacao/localizacao_harmonicas_mult3.csv) | mesmo teste com harmônicas 3, 6, 9, 12, 15 |
+| [`localizacao_cnn_vs_yolo.csv`](results/localizacao/localizacao_cnn_vs_yolo.csv) | CNN vs YOLO por sinal (treino P3-C2) |
+| [`localizacao_4regioes_matriz.csv`](results/localizacao/localizacao_4regioes_matriz.csv) | matriz treino x teste, corrente fases C e A, 100 harmônicos, normalizada |
+| [`localizacao_ruido_matrizes.csv`](results/localizacao/localizacao_ruido_matrizes.csv) | 3 matrizes de localização (30, 45 e 60 dB), com 6 conjuntos por eixo |
+| [`localizacao_ruido_por_cenario.csv`](results/localizacao/localizacao_ruido_por_cenario.csv) | localização com corrente da fase C, 100 harmônicos, normalizada, nos blocos P3-C2 e P2-C2, com condições sem ruído e a 30, 45 e 60 dB |
+| [`modos_imagem_aic_bic.csv`](results/localizacao/modos_imagem_aic_bic.csv) | modos de imagem x escala, ordenados por AIC |
 
 Os CSVs de localização com ruído preservam a orientação de linhas e colunas da
 planilha. As acurácias estão em %. Nas três matrizes, a média das 36 células
