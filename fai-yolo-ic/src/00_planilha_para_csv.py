@@ -43,10 +43,6 @@ def sset(s):
     return re.sub(r"\s*-\s*", "-", s.strip())
 
 
-def cell(ws, row, col):
-    return ws.cell(row=row, column=col).value
-
-
 def deteccao():
     ws = wb["Página1"]
     rows, treino, cur = [], None, [None] * 4
@@ -106,36 +102,45 @@ def ruido():
 
 def localizacao():
     ws = wb["Localização"]
+    # A planilha atual deslocou os blocos originais uma linha para baixo.
+    header_row = next(
+        row for row in (3, 4) if ws.cell(row, 5).value == "P1 - C1"
+    )
+    offset = header_row - 3
+
+    def cell(row, col):
+        return ws.cell(row + offset, col).value
+
     # (a) número de regiões x conjunto de teste (P3-C2, corrente fase B, 7 harm, normalizada)
-    hdr = [sset(cell(ws, 3, c)) for c in range(5, 11)]
+    hdr = [sset(cell(3, c)) for c in range(5, 11)]
     rows = []
     for r in range(4, 9):
         rows.append({
             "treino": "P3-C2",  # a linha de 33 regiões estava como "P3 - C3" (provável erro)
-            "n_regioes": int(re.search(r"\d+", cell(ws, r, 3)).group()),
-            **{f"teste_{h}": num(cell(ws, r, 5 + i)) for i, h in enumerate(hdr)},
+            "n_regioes": int(re.search(r"\d+", cell(r, 3)).group()),
+            **{f"teste_{h}": num(cell(r, 5 + i)) for i, h in enumerate(hdr)},
         })
     pd.DataFrame(rows).to_csv(OUT / "localizacao_n_regioes.csv", index=False)
 
     # (b) YOLO 4 regiões por barra de medição (corrente fase B, 5 harmônicos 12-16)
     rows = []
     for r in range(11, 41):
-        b = cell(ws, r, 2)
+        b = cell(r, 2)
         if b is None:
             continue
         rows.append({
             "barra": b,
             "medida": "div" if b.endswith("div") else ("subestacao" if b == "MSub" else "bruta"),
-            "acc_normalizada": num(cell(ws, r, 3)),
-            "acc_log": num(cell(ws, r, 4)),
-            "aic": num(cell(ws, r, 5)),
-            "bic": num(cell(ws, r, 6)),
+            "acc_normalizada": num(cell(r, 3)),
+            "acc_log": num(cell(r, 4)),
+            "aic": num(cell(r, 5)),
+            "bic": num(cell(r, 6)),
         })
     pd.DataFrame(rows).to_csv(OUT / "localizacao_yolo_por_barra.csv", index=False)
 
     # (c) harmônicas múltiplas de 3 (3, 6, 9, 12, 15), 4 regiões
-    rows = [{"barra": cell(ws, r, 2), "acc_normalizada": num(cell(ws, r, 3)),
-             "acc_log": num(cell(ws, r, 4))} for r in range(44, 49)]
+    rows = [{"barra": cell(r, 2), "acc_normalizada": num(cell(r, 3)),
+             "acc_log": num(cell(r, 4))} for r in range(44, 49)]
     pd.DataFrame(rows).to_csv(OUT / "localizacao_harmonicas_mult3.csv", index=False)
 
     # (d) CNN vs YOLO por sinal (treino P3-C2)
@@ -143,43 +148,89 @@ def localizacao():
     for r in range(52, 62):
         rows.append({
             "treino": "P3-C2",
-            "sinal": cell(ws, r, 2),
-            "cnn_normalizada": acc(cell(ws, r, 5)),
-            "cnn_log": acc(cell(ws, r, 6)),
-            "yolo_4regioes": acc(cell(ws, r, 7)),
-            "yolo_aic": num(cell(ws, r, 8)),
-            "yolo_bic": num(cell(ws, r, 9)),
-            "yolo_5regioes": acc(cell(ws, r, 10)),
-            "yolo_6regioes": acc(cell(ws, r, 11)),
+            "sinal": cell(r, 2),
+            "cnn_normalizada": acc(cell(r, 5)),
+            "cnn_log": acc(cell(r, 6)),
+            "yolo_4regioes": acc(cell(r, 7)),
+            "yolo_aic": num(cell(r, 8)),
+            "yolo_bic": num(cell(r, 9)),
+            "yolo_5regioes": acc(cell(r, 10)),
+            "yolo_6regioes": acc(cell(r, 11)),
         })
     pd.DataFrame(rows).to_csv(OUT / "localizacao_cnn_vs_yolo.csv", index=False)
 
     # (e) matriz 4 regiões, corrente fases C e A, 100 harmônicos, normalizada
     rows = []
-    hdr = [sset(cell(ws, 12, c)) for c in range(16, 22)]
+    hdr = [sset(cell(12, c)) for c in range(16, 22)]
     for first in (4, 13):
         for r in range(first, first + 6):
             rows.append({
-                "treino": sset(cell(ws, r, 12)),
-                "sinal": cell(ws, r, 13),
-                **{f"teste_{h}": num(cell(ws, r, 16 + i)) for i, h in enumerate(hdr)},
+                "treino": sset(cell(r, 12)),
+                "sinal": cell(r, 13),
+                **{f"teste_{h}": num(cell(r, 16 + i)) for i, h in enumerate(hdr)},
             })
     pd.DataFrame(rows).to_csv(OUT / "localizacao_4regioes_matriz.csv", index=False)
 
     # (f) modos de imagem x AIC/BIC (ResNet18, harmônicos 12-49)
     rows = []
     for r in range(25, 69):
-        if cell(ws, r, 12) is None:
+        if cell(r, 12) is None:
             continue
         rows.append({
-            "modo_imagem": cell(ws, r, 12),
-            "escala": cell(ws, r, 13),
-            "k_harmonicos": int(num(cell(ws, r, 14))),
-            "menor_loss_treino": num(cell(ws, r, 15)),
-            "aic": num(cell(ws, r, 16)),
-            "bic": num(cell(ws, r, 17)),
+            "modo_imagem": cell(r, 12),
+            "escala": cell(r, 13),
+            "k_harmonicos": int(num(cell(r, 14))),
+            "menor_loss_treino": num(cell(r, 15)),
+            "aic": num(cell(r, 16)),
+            "bic": num(cell(r, 17)),
         })
     pd.DataFrame(rows).sort_values("aic").to_csv(OUT / "modos_imagem_aic_bic.csv", index=False)
+
+
+    localizacao_com_ruido(ws)
+
+
+def localizacao_com_ruido(ws):
+    if ws["X3"].value != "30db":
+        return
+
+    matrizes = []
+    for header_row in (3, 11, 19):
+        snr_db = int(ws.cell(header_row, 24).value.removesuffix("db"))
+        for row in range(header_row + 1, header_row + 7):
+            for col in range(25, 31):
+                # Preserva a orientação original até confirmar treino x teste.
+                matrizes.append({
+                    "snr_db": snr_db,
+                    "conjunto_linha": sset(ws.cell(row, 24).value),
+                    "conjunto_coluna": sset(ws.cell(3, col).value),
+                    "acuracia_pct": num(ws.cell(row, col).value),
+                })
+    pd.DataFrame(matrizes).to_csv(
+        OUT / "localizacao_ruido_matrizes.csv", index=False
+    )
+
+    cenarios = []
+    for first_col in (18, 24):
+        bloco = sset(ws.cell(27, first_col + 1).value)
+        sinal = ws.cell(27, first_col + 2).value
+        for row in range(29, 53):
+            cenario = ws.cell(row, first_col).value
+            match = re.fullmatch(r"(P\d\s*-\s*C\d)(?:\s+(\d+)db)?", cenario)
+            conjunto, snr_db = match.groups()
+            for col in range(first_col + 1, first_col + 5):
+                condicao = ws.cell(28, col).value
+                cenarios.append({
+                    "bloco": bloco,
+                    "sinal": sinal,
+                    "conjunto_linha": sset(conjunto),
+                    "condicao_linha": f"SNR_{snr_db}dB" if snr_db else "Sem Ruido",
+                    "condicao_coluna": condicao,
+                    "acuracia_pct": num(ws.cell(row, col).value),
+                })
+    pd.DataFrame(cenarios).to_csv(
+        OUT / "localizacao_ruido_por_cenario.csv", index=False
+    )
 
 
 if __name__ == "__main__":
