@@ -1,0 +1,193 @@
+bloco,sinal,conjunto_linha,condicao_linha,condicao_coluna,acuracia_pct
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,Sem Ruido,91.61
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,SNR_30dB,30.77
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,SNR_45dB,55.24
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,SNR_60dB,43.36
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,Sem Ruido,95.8
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,SNR_30dB,30.77
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,SNR_45dB,63.64
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,SNR_60dB,53.85
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,Sem Ruido,90.91
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,SNR_30dB,32.87
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,SNR_45dB,60.84
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,SNR_60dB,48.25
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,Sem Ruido,90.21
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,SNR_30dB,31.47
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,SNR_45dB,68.53
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,SNR_60dB,56.64
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,Sem Ruido,96.35
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,SNR_30dB,21.17
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,SNR_45dB,58.39
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,SNR_60dB,36.5
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,Sem Ruido,99.34
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,SNR_30dB,37.75
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,SNR_45dB,76.16
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,SNR_60dB,68.87
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,Sem Ruido,24.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,SNR_30dB,35.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,SNR_45dB,38.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,SNR_60dB,36.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,Sem Ruido,23.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,SNR_30dB,52.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,SNR_45dB,56.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,SNR_60dB,46.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,Sem Ruido,22.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,SNR_30dB,38.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,SNR_45dB,35.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,SNR_60dB,35.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,Sem Ruido,21.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,SNR_30dB,51.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,SNR_45dB,48.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,SNR_60dB,37.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,Sem Ruido,26.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,SNR_30dB,32.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,SNR_45dB,34.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,SNR_60dB,35.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,Sem Ruido,22.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,SNR_30dB,46.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,SNR_45dB,38.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,SNR_60dB,37.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,Sem Ruido,32.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,SNR_30dB,44.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,SNR_45dB,54.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,SNR_60dB,38.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,Sem Ruido,38.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,SNR_30dB,32.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,SNR_45dB,71.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,SNR_60dB,64.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,Sem Ruido,32.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,SNR_30dB,36.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,SNR_45dB,55.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,SNR_60dB,36.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,Sem Ruido,38.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,SNR_30dB,40.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,SNR_45dB,73.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,SNR_60dB,52.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,Sem Ruido,42.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,SNR_30dB,16.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,SNR_45dB,40.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,SNR_60dB,33.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,Sem Ruido,36.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,SNR_30dB,39.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,SNR_45dB,72.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,SNR_60dB,50.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,Sem Ruido,32.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,SNR_30dB,28.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,SNR_45dB,64.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,SNR_60dB,69.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,Sem Ruido,64.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,SNR_30dB,36.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,SNR_45dB,66.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,SNR_60dB,74.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,Sem Ruido,32.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,SNR_30dB,32.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,SNR_45dB,64.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,SNR_60dB,65.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,Sem Ruido,48.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,SNR_30dB,34.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,SNR_45dB,70.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,SNR_60dB,78.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,Sem Ruido,28.67
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,SNR_30dB,38.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,SNR_45dB,64.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,SNR_60dB,50.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,Sem Ruido,45.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,SNR_30dB,36.0
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,SNR_45dB,69.33
+P3-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,SNR_60dB,81.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,Sem Ruido,86.71
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,SNR_30dB,27.27
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,SNR_45dB,48.25
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,Sem Ruido,SNR_60dB,63.64
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,Sem Ruido,93.01
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,SNR_30dB,34.27
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,SNR_45dB,66.43
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,Sem Ruido,SNR_60dB,78.32
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,Sem Ruido,90.21
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,SNR_30dB,28.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,SNR_45dB,48.95
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,Sem Ruido,SNR_60dB,67.13
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,Sem Ruido,96.5
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,SNR_30dB,32.17
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,SNR_45dB,62.94
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,Sem Ruido,SNR_60dB,75.52
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,Sem Ruido,94.16
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,SNR_30dB,13.87
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,SNR_45dB,37.23
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,Sem Ruido,SNR_60dB,69.34
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,Sem Ruido,91.39
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,SNR_30dB,44.37
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,SNR_45dB,76.82
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,Sem Ruido,SNR_60dB,76.16
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,Sem Ruido,26.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,SNR_30dB,38.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,SNR_45dB,36.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_30dB,SNR_60dB,35.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,Sem Ruido,29.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,SNR_30dB,44.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,SNR_45dB,54.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_30dB,SNR_60dB,47.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,Sem Ruido,26.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,SNR_30dB,32.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,SNR_45dB,36.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_30dB,SNR_60dB,34.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,Sem Ruido,28.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,SNR_30dB,43.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,SNR_45dB,44.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_30dB,SNR_60dB,36.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,Sem Ruido,26.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,SNR_30dB,31.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,SNR_45dB,34.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_30dB,SNR_60dB,34.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,Sem Ruido,26.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,SNR_30dB,44.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,SNR_45dB,42.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_30dB,SNR_60dB,37.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,Sem Ruido,28.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,SNR_30dB,29.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,SNR_45dB,58.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_45dB,SNR_60dB,41.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,Sem Ruido,35.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,SNR_30dB,36.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,SNR_45dB,70.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_45dB,SNR_60dB,68.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,Sem Ruido,28.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,SNR_30dB,32.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,SNR_45dB,56.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_45dB,SNR_60dB,38.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,Sem Ruido,32.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,SNR_30dB,35.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,SNR_45dB,73.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_45dB,SNR_60dB,54.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,Sem Ruido,26.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,SNR_30dB,19.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,SNR_45dB,45.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_45dB,SNR_60dB,35.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,Sem Ruido,30.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,SNR_30dB,37.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,SNR_45dB,72.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_45dB,SNR_60dB,51.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,Sem Ruido,31.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,SNR_30dB,33.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,SNR_45dB,59.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C1,SNR_60dB,SNR_60dB,66.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,Sem Ruido,52.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,SNR_30dB,35.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,SNR_45dB,66.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P1-C2,SNR_60dB,SNR_60dB,82.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,Sem Ruido,30.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,SNR_30dB,28.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,SNR_45dB,64.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C1,SNR_60dB,SNR_60dB,58.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,Sem Ruido,46.0
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,SNR_30dB,38.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,SNR_45dB,66.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P2-C2,SNR_60dB,SNR_60dB,87.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,Sem Ruido,27.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,SNR_30dB,27.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,SNR_45dB,54.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C1,SNR_60dB,SNR_60dB,51.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,Sem Ruido,39.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,SNR_30dB,36.67
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,SNR_45dB,73.33
+P2-C2,Corrente/FaseC/Amplitude/100_harmonicos/Normalizada,P3-C2,SNR_60dB,SNR_60dB,78.67
