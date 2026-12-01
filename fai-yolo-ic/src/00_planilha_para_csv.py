@@ -15,7 +15,10 @@ from openpyxl import load_workbook
 
 XLSX = Path(sys.argv[1] if len(sys.argv) > 1 else "results/raw/Resultados_IC.xlsx")
 OUT = Path("results")
-OUT.mkdir(exist_ok=True)
+DETECCAO_OUT = OUT / "deteccao"
+LOCALIZACAO_OUT = OUT / "localizacao"
+DETECCAO_OUT.mkdir(parents=True, exist_ok=True)
+LOCALIZACAO_OUT.mkdir(parents=True, exist_ok=True)
 wb = load_workbook(XLSX, data_only=True)
 SETS = ["P1-C1", "P1-C2", "P2-C1", "P2-C2", "P3-C1", "P3-C2"]
 
@@ -72,7 +75,7 @@ def deteccao():
         })
     df = pd.DataFrame(rows)
     assert len(df) == 504, len(df)
-    df.to_csv(OUT / "deteccao_6x6.csv", index=False)
+    df.to_csv(DETECCAO_OUT / "deteccao_6x6.csv", index=False)
     return df
 
 
@@ -97,7 +100,7 @@ def ruido():
             "treino_45dB": acc(r[c30 + 1]),
             "treino_60dB": acc(r[c30 + 2]),
         })
-    pd.DataFrame(rows).to_csv(OUT / "ruido.csv", index=False)
+    pd.DataFrame(rows).to_csv(DETECCAO_OUT / "ruido.csv", index=False)
 
 
 def localizacao():
@@ -120,7 +123,7 @@ def localizacao():
             "n_regioes": int(re.search(r"\d+", cell(r, 3)).group()),
             **{f"teste_{h}": num(cell(r, 5 + i)) for i, h in enumerate(hdr)},
         })
-    pd.DataFrame(rows).to_csv(OUT / "localizacao_n_regioes.csv", index=False)
+    pd.DataFrame(rows).to_csv(LOCALIZACAO_OUT / "localizacao_n_regioes.csv", index=False)
 
     # (b) YOLO 4 regiões por barra de medição (corrente fase B, 5 harmônicos 12-16)
     rows = []
@@ -136,12 +139,12 @@ def localizacao():
             "aic": num(cell(r, 5)),
             "bic": num(cell(r, 6)),
         })
-    pd.DataFrame(rows).to_csv(OUT / "localizacao_yolo_por_barra.csv", index=False)
+    pd.DataFrame(rows).to_csv(LOCALIZACAO_OUT / "localizacao_yolo_por_barra.csv", index=False)
 
     # (c) harmônicas múltiplas de 3 (3, 6, 9, 12, 15), 4 regiões
     rows = [{"barra": cell(r, 2), "acc_normalizada": num(cell(r, 3)),
              "acc_log": num(cell(r, 4))} for r in range(44, 49)]
-    pd.DataFrame(rows).to_csv(OUT / "localizacao_harmonicas_mult3.csv", index=False)
+    pd.DataFrame(rows).to_csv(LOCALIZACAO_OUT / "localizacao_harmonicas_mult3.csv", index=False)
 
     # (d) CNN vs YOLO por sinal (treino P3-C2)
     rows = []
@@ -157,7 +160,7 @@ def localizacao():
             "yolo_5regioes": acc(cell(r, 10)),
             "yolo_6regioes": acc(cell(r, 11)),
         })
-    pd.DataFrame(rows).to_csv(OUT / "localizacao_cnn_vs_yolo.csv", index=False)
+    pd.DataFrame(rows).to_csv(LOCALIZACAO_OUT / "localizacao_cnn_vs_yolo.csv", index=False)
 
     # (e) matriz 4 regiões, corrente fases C e A, 100 harmônicos, normalizada
     rows = []
@@ -169,7 +172,7 @@ def localizacao():
                 "sinal": cell(r, 13),
                 **{f"teste_{h}": num(cell(r, 16 + i)) for i, h in enumerate(hdr)},
             })
-    pd.DataFrame(rows).to_csv(OUT / "localizacao_4regioes_matriz.csv", index=False)
+    pd.DataFrame(rows).to_csv(LOCALIZACAO_OUT / "localizacao_4regioes_matriz.csv", index=False)
 
     # (f) modos de imagem x AIC/BIC (ResNet18, harmônicos 12-49)
     rows = []
@@ -184,7 +187,7 @@ def localizacao():
             "aic": num(cell(r, 16)),
             "bic": num(cell(r, 17)),
         })
-    pd.DataFrame(rows).sort_values("aic").to_csv(OUT / "modos_imagem_aic_bic.csv", index=False)
+    pd.DataFrame(rows).sort_values("aic").to_csv(LOCALIZACAO_OUT / "modos_imagem_aic_bic.csv", index=False)
 
 
     localizacao_com_ruido(ws)
@@ -207,7 +210,7 @@ def localizacao_com_ruido(ws):
                     "acuracia_pct": num(ws.cell(row, col).value),
                 })
     pd.DataFrame(matrizes).to_csv(
-        OUT / "localizacao_ruido_matrizes.csv", index=False
+        LOCALIZACAO_OUT / "localizacao_ruido_matrizes.csv", index=False
     )
 
     cenarios = []
@@ -229,7 +232,7 @@ def localizacao_com_ruido(ws):
                     "acuracia_pct": num(ws.cell(row, col).value),
                 })
     pd.DataFrame(cenarios).to_csv(
-        OUT / "localizacao_ruido_por_cenario.csv", index=False
+        LOCALIZACAO_OUT / "localizacao_ruido_por_cenario.csv", index=False
     )
 
 
