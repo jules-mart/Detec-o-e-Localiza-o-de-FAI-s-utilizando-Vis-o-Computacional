@@ -25,7 +25,7 @@ Variações de entrada testadas:
 ```
 src/        scripts (00_planilha_para_csv.py, train_yolo_cls.py)
 notebooks/  preparo de dados, detecção e localização no Colab
-data/       dados (não versionados) e data/regioes_4.csv (barra -> região)
+data/       guia de acesso aos dados e regioes_4.csv (barra -> região)
 results/
   deteccao/     CSVs dos experimentos de detecção
   localizacao/  CSVs dos experimentos de localização
@@ -33,6 +33,16 @@ results/
 ```
 
 Os [notebooks do Colab](notebooks/README.md) documentam as etapas de preparo de dados, treino e avaliação.
+
+## Acesso aos dados de simulação
+
+Os dados usados nas simulações ficam no Google Drive com acesso restrito. Para
+reexecutar os experimentos a partir desses dados, solicite acesso à equipe do projeto
+e siga o [guia de configuração dos dados](data/README.md).
+
+A [planilha de resultados](results/raw/Resultados_IC.xlsx) e os CSVs de detecção e
+localização estão versionados no GitHub. A geração das tabelas a partir da planilha
+pode ser feita com os arquivos do repositório.
 
 ## Resultados (`results/`)
 
