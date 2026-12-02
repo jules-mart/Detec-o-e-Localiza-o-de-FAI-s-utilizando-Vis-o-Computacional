@@ -24,13 +24,15 @@ Variações de entrada testadas:
 
 ```
 src/        scripts (00_planilha_para_csv.py, train_yolo_cls.py)
-notebooks/  notebooks do Colab
+notebooks/  preparo de dados, detecção e localização no Colab
 data/       dados (não versionados) e data/regioes_4.csv (barra -> região)
 results/
   deteccao/     CSVs dos experimentos de detecção
   localizacao/  CSVs dos experimentos de localização
   raw/          planilha de referência com os dados das duas tarefas
 ```
+
+Os [notebooks do Colab](notebooks/README.md) documentam as etapas de preparo de dados, treino e avaliação.
 
 ## Resultados (`results/`)
 
