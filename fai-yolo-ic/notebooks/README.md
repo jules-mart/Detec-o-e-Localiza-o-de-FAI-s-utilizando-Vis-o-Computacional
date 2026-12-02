@@ -1,10 +1,43 @@
-# Notebooks
+# Notebooks dos experimentos de FAI
 
-Colocar aqui (exportados do Colab, de preferência com as saídas limpas):
+Os notebooks foram exportados do Google Colab. Os caminhos de entrada e saída refletem
+a organização do Drive usada em cada experimento. Antes de executar, monte o Drive no
+Colab e ajuste os caminhos em `/content/drive/MyDrive/` para as pastas da sua cópia.
+Consulte a [estrutura dos dados](../data/README.md) para localizar as simulações e o
+mapeamento de barras.
 
-- pipeline .mat -> matrizes -> heatmaps
-- treino/avaliação de detecção
-- treino/avaliação de localização (YOLO e CNN ResNet18)
-- cálculo de AIC/BIC
+## Ordem sugerida
 
-TODO: portar a lógica estável dos notebooks para `src/` (hoje só a extração da planilha e o treino do YOLO estão lá).
+Para **detecção**, gere as matrizes e os mapas de calor, inclua os exemplos sem FAI
+quando necessário e treine o YOLO. Com os mapas de calor prontos, comece direto no treino.
+
+Para **localização**, use os experimentos por barra se partir das simulações ou monte
+as divisões por região se já tiver as imagens. Use o script de treino para comparar
+as divisões. ResNet18, AIC/BIC e seleção de barras são análises complementares.
+
+## Preparo dos dados
+
+| Notebook | Entradas e objetivo |
+|---|---|
+| [Gerar matrizes por FFT](preparo/gerar_matrizes_fft.ipynb) | Lê as simulações `.mat` com h5py e gera matrizes de harmônicos. |
+| [Gerar mapas de calor](preparo/gerar_heatmaps.ipynb) | Lê matrizes `.npy` e gera imagens com NumPy e Matplotlib. Usa scikit-learn para a divisão dos exemplos. |
+| [Adicionar exemplos sem FAI](preparo/adicionar_nao_fai.ipynb) | Copia mapas de calor sem FAI para a estrutura de imagens do conjunto escolhido. |
+
+## Detecção
+
+| Notebook | Entradas e objetivo |
+|---|---|
+| [Treinar YOLO em lote](deteccao/treino_yolo_em_lote.ipynb) | Percorre configurações de mapas de calor para treino e avaliação com Ultralytics. |
+
+## Localização
+
+| Notebook | Entradas e objetivo |
+|---|---|
+| [Experimentos por barra](localizacao/experimentos_por_barra.ipynb) | Gera matrizes e mapas de calor por barra a partir das simulações, treina YOLO e registra resultados. |
+| [Variantes de imagem, CNN e AIC/BIC](localizacao/variantes_cnn_aic_bic.ipynb) | Reúne experimentos de geração de imagens, ResNet18 e cálculo dos critérios AIC/BIC. Usa PyTorch, torchvision, OpenCV e scikit-learn. |
+| [Comparar divisões em regiões](localizacao/testar_divisoes_em_regioes.ipynb) | Monta datasets por região. Use o [script de treino](../src/train_yolo_cls.py) para treinar e testar cada divisão. |
+| [Selecionar barras com Random Forest](localizacao/selecao_barras_random_forest.ipynb) | Extrai características das matrizes NumPy para testar combinações de barras com scikit-learn. |
+
+O notebook de **experimentos por barra** tem uma célula opcional que escreve na planilha Google `Resultados IC` usando `gspread`. Execute essa célula somente após selecionar uma cópia da planilha e
+confirmar a aba e os intervalos de destino. Para treinos com YOLO e ResNet18, use um
+ambiente do Colab com GPU quando disponível.
