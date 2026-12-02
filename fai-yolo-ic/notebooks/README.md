@@ -21,6 +21,7 @@ as divisões. ResNet18, AIC/BIC e seleção de barras são análises complementa
 |---|---|
 | [Gerar matrizes por FFT](preparo/gerar_matrizes_fft.ipynb) | Lê as simulações `.mat` com h5py e gera matrizes de harmônicos. |
 | [Gerar mapas de calor](preparo/gerar_heatmaps.ipynb) | Lê matrizes `.npy` e gera imagens com NumPy e Matplotlib. Usa scikit-learn para a divisão dos exemplos. |
+| [Gerar mapas de calor com ruído](preparo/gerar_heatmaps_com_ruido.ipynb) | Lê o sinal de corrente dos arquivos MATLAB, aplica ruído gaussiano antes da FFT e gera imagens a 30, 45 e 60 dB. Registra a divisão por simulação em um CSV. |
 | [Adicionar exemplos sem FAI](preparo/adicionar_nao_fai.ipynb) | Copia mapas de calor sem FAI para a estrutura de imagens do conjunto escolhido. |
 
 ## Detecção
