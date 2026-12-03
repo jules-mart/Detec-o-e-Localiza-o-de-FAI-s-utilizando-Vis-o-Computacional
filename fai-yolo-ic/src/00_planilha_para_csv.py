@@ -202,11 +202,10 @@ def localizacao_com_ruido(ws):
         snr_db = int(ws.cell(header_row, 24).value.removesuffix("db"))
         for row in range(header_row + 1, header_row + 7):
             for col in range(25, 31):
-                # Preserva a orientação original até confirmar treino x teste.
                 matrizes.append({
                     "snr_db": snr_db,
-                    "conjunto_linha": sset(ws.cell(row, 24).value),
-                    "conjunto_coluna": sset(ws.cell(3, col).value),
+                    "modelo": sset(ws.cell(row, 24).value),
+                    "conjunto_teste": sset(ws.cell(3, col).value),
                     "acuracia_pct": num(ws.cell(row, col).value),
                 })
     pd.DataFrame(matrizes).to_csv(

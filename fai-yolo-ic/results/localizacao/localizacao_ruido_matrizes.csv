@@ -1,4 +1,4 @@
-snr_db,conjunto_linha,conjunto_coluna,acuracia_pct
+snr_db,modelo,conjunto_teste,acuracia_pct
 30,P3-C2,P3-C2,46.67
 30,P3-C2,P3-C1,32.67
 30,P3-C2,P2-C2,51.33

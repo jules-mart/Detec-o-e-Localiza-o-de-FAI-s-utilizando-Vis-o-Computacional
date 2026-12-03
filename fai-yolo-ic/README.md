@@ -58,12 +58,13 @@ ruído; em `deteccao_6x6.csv` estão como fração (0 a 1), como na planilha.
 | [`localizacao_harmonicas_mult3.csv`](results/localizacao/localizacao_harmonicas_mult3.csv) | mesmo teste com harmônicas 3, 6, 9, 12, 15 |
 | [`localizacao_cnn_vs_yolo.csv`](results/localizacao/localizacao_cnn_vs_yolo.csv) | CNN vs YOLO por sinal (treino P3-C2) |
 | [`localizacao_4regioes_matriz.csv`](results/localizacao/localizacao_4regioes_matriz.csv) | matriz treino x teste, corrente fases C e A, 100 harmônicos, normalizada |
-| [`localizacao_ruido_matrizes.csv`](results/localizacao/localizacao_ruido_matrizes.csv) | 3 matrizes de localização (30, 45 e 60 dB), com 6 conjuntos por eixo |
+| [`localizacao_ruido_matrizes.csv`](results/localizacao/localizacao_ruido_matrizes.csv) | 3 matrizes de localização (30, 45 e 60 dB), com 6 modelos nas linhas e 6 conjuntos de teste nas colunas |
 | [`localizacao_ruido_por_cenario.csv`](results/localizacao/localizacao_ruido_por_cenario.csv) | localização com corrente da fase C, 100 harmônicos, normalizada, nos blocos P3-C2 e P2-C2, com condições sem ruído e a 30, 45 e 60 dB |
 | [`modos_imagem_aic_bic.csv`](results/localizacao/modos_imagem_aic_bic.csv) | modos de imagem x escala, ordenados por AIC |
 
-Os CSVs de localização com ruído preservam a orientação de linhas e colunas da
-planilha. As acurácias estão em %. Nas três matrizes, a média das 36 células
+Nas matrizes de localização com ruído, `modelo` identifica o modelo pelo cenário
+da linha, e `conjunto_teste` identifica o cenário avaliado na coluna. As acurácias
+estão em %. Nas três matrizes, a média das 36 células
 foi de 38,80% (30 dB), 53,04% (45 dB) e 66,02% (60 dB).
 
 ## Resultados preliminares (detecção)
