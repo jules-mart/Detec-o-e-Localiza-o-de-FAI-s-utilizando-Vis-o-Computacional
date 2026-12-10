@@ -42,3 +42,8 @@ as divisões. ResNet18, AIC/BIC e seleção de barras são análises complementa
 O notebook de **experimentos por barra** tem uma célula opcional que escreve na planilha Google `Resultados IC` usando `gspread`. Execute essa célula somente após selecionar uma cópia da planilha e
 confirmar a aba e os intervalos de destino. Para treinos com YOLO e ResNet18, use um
 ambiente do Colab com GPU quando disponível.
+
+## Testes de redução de ruído
+
+O [guia dos testes de redução de ruído](testes_ruido/README.md) reúne os experimentos
+com filtros espectrais, U-Net e classificação YOLO em quatro regiões.
